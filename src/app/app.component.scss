@@ -1,0 +1,140 @@
+/* Footer Styles (Unchanged) */
+.footer {
+  background: #1976d2;
+  color: white;
+  padding: 20px 40px;
+  margin-top: 40px;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer-left h3 {
+  margin: 0 0 10px 0;
+}
+
+.footer-left p {
+  margin: 4px 0;
+  font-size: 14px;
+}
+
+.footer-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-right p {
+  margin: 0;
+  margin-right: 10px;
+}
+
+.footer-right a {
+  color: white;
+  text-decoration: none;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 15px;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  padding-top: 10px;
+  font-size: 13px;
+}
+
+/* Navigation Styles */
+.center-nav {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.center-nav a {
+  color: rgb(11, 11, 11);
+  font-weight: 500;
+}
+
+.welcome-banner {
+  background: linear-gradient(135deg, #ff9800, #f44336);
+  color: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.mobile-menu-btn {
+  display: none;
+  margin-left: auto; /* Pushes the button to the far right */
+}
+
+/* Sidenav Styles to resemble the image's simplicity */
+.mobile-sidenav a.mat-list-item {
+  color: #333;
+  font-size: 16px;
+  line-height: 48px;
+  height: 48px;
+  padding-left: 20px;
+  border-bottom: 1px solid #eee;
+}
+
+.mobile-sidenav a.mat-list-item:hover {
+  background: #f0f0f0;
+}
+
+/* Welcome Section Styling for the main content visibility */
+.welcome-section {
+  padding: 20px;
+  text-align: center;
+}
+
+.welcome-text {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  /* Hide the desktop links */
+  .desktop-nav {
+    display: none;
+  }
+
+  /* Show the mobile menu button */
+  .mobile-menu-btn {
+    display: block;
+    /* Reset background and color for a cleaner header */
+    color: white; 
+  }
+
+  /* Adjust the toolbar for a mobile view closer to the image, though maintaining your theme colors */
+  .welcome-banner.mobile-header {
+    justify-content: space-between;
+    padding: 0 16px; 
+  }
+}
+.mobile-dropdown {
+  display: flex;
+  flex-direction: column;
+  background: white;
+  border-top: 1px solid #ddd;
+}
+
+.mobile-dropdown a.mat-list-item {
+  color: #333;
+  font-size: 16px;
+  padding: 12px 16px;
+  border-bottom: 1px solid #eee;
+}
+
+.mobile-dropdown a.mat-list-item:hover {
+  background: #f5f5f5;
+}
+
+/* Mobile only */
+@media (min-width: 769px) {
+  .mobile-dropdown {
+    display: none;
+  }
+}
